@@ -116,6 +116,11 @@ All agents call the DeepSeek API through the OpenAI-compatible client (model nam
 - CleanVul: https://github.com/yikun-li/CleanVul
 - CrossVul: https://zenodo.org/records/4734050 (Hugging Face: [`hitoshura25/crossvul`](https://huggingface.co/datasets/hitoshura25/crossvul))
 - NVD API: https://nvd.nist.gov/developers/vulnerabilities
+  
+## Authors
+
+- Bushra Salama Aljohani (corresponding author)
+- Abdulmajeed Aljuhani
 
 ## License
 
