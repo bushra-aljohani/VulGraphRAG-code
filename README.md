@@ -1,6 +1,6 @@
 # VulGraphRAG
 
-Code for the paper **"VulGraphRAG: An Empirical Study of Retrieval Strategies for Knowledge Graph-Grounded Multi-Agent Software Vulnerability Analysis"** (under review).
+Code for the paper **"VulGraphRAG: An Empirical Study of Retrieval Strategies for Knowledge Graph-Grounded Multi-Agent Software Vulnerability Analysis"**.
 
 ## Summary
 
@@ -116,19 +116,6 @@ All agents call the DeepSeek API through the OpenAI-compatible client (model nam
 - CleanVul: https://github.com/yikun-li/CleanVul
 - CrossVul: https://zenodo.org/records/4734050 (Hugging Face: [`hitoshura25/crossvul`](https://huggingface.co/datasets/hitoshura25/crossvul))
 - NVD API: https://nvd.nist.gov/developers/vulnerabilities
-
-A prepared copy of the database, including the intermediate and result tables used by the evaluation scripts, is available from the corresponding author upon reasonable request.
-
-## Citation
-
-```bibtex
-@article{vulgraphrag2026,
-  title   = {VulGraphRAG: An Empirical Study of Retrieval Strategies for Knowledge Graph-Grounded Multi-Agent Software Vulnerability Analysis},
-  author  = {Aljohani, Bushra Salama and Aljuhani, Abdulmajeed},
-  year    = {2026},
-  note    = {Under review}
-}
-```
 
 ## License
 
