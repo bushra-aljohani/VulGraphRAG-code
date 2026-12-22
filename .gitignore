@@ -1,0 +1,35 @@
+# Secrets
+.env
+*.env
+
+# Data and databases (not distributed)
+datasets/
+datasets.db
+datasets.db-*
+*.db
+*.sqlite
+*.parquet
+*.npy
+*.pkl
+*.csv
+!data/test_set_ids.csv
+data/bm25_indexes/
+
+# Outputs
+*.log
+docs/graph_schema.*
+docs/graph_subgraph.*
+retrieval_metrics_results.json
+mlruns/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
