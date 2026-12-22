@@ -1,6 +1,6 @@
 # VulGraphRAG
 
-Code for the paper **"VulGraphRAG: An Empirical Study of Retrieval Strategies for Knowledge Graph-Grounded Multi-Agent Software Vulnerability Analysis"**.
+Code for the paper **"VulGraphRAG: A Knowledge Graph-Augmented Retrieval and Reasoning Framework for Multi-Dimensional Vulnerability Analysis"**.
 
 ## Summary
 
